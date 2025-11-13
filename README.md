@@ -2,6 +2,10 @@
 
 A web application that helps students find other students at their drop location using Neo4j graph database and social proximity scoring.
 
+## Project Demo - Basic Version
+
+https://github.com/user-attachments/assets/e81123b4-2d91-4b7d-8f6b-dc7fd105de19
+
 ## Prerequisites
 - Node.js (v14 or higher)
 - Neo4j Database (running with your student data)
